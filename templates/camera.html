@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Validação Sequencial de Selfies</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h2>Validação da foto</h2>
+
+<div class="camera-container">
+    <video id="video" autoplay></video>
+    <div class="overlay"></div>
+</div>
+
+<div class="status" id="status">Posicione seu rosto na moldura</div>
+
+<div id="contador">Foto 0 de 5</div>
+
+<button id="btn">Capturar</button>
+
+<div id="miniaturas"></div>
+
+<script src="{{ url_for('static', filename='js/camera.js') }}"></script>
+
+</body>
+</html>
